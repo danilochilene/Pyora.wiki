@@ -1,4 +1,4 @@
-<code>
+<pre><code>
 CREATE USER "ZABBIX" IDENTIFIED BY "password";
 GRANT "CONNECT" TO "ZABBIX";
 grant select on v_$instance to zabbix;
@@ -12,4 +12,4 @@ grant select on v_$archived_log to zabbix;
 grant select on v_$loghist to zabbix;
 grant select on v_$system_event to zabbix;
 grant select on v_$event_name to zabbix;
-</code>
+</code></pre>
