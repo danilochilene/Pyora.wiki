@@ -12,4 +12,5 @@ grant select on v_$archived_log to zabbix;
 grant select on v_$loghist to zabbix;
 grant select on v_$system_event to zabbix;
 grant select on v_$event_name to zabbix;
+grant select on v_$rman_backup_job_details to zabbix; 
 </code></pre>
